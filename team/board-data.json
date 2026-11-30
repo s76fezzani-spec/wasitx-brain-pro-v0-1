@@ -1,0 +1,1370 @@
+{
+  "version": 110,
+  "updated_at": "30‏/11‏/2026، 10:07 ص",
+  "staff": [
+    {
+      "id": "ceo",
+      "name": "Sam",
+      "department": "المدير التنفيذي",
+      "status": "مفعّل",
+      "session_status": "هذه المحادثة",
+      "employment_status": "مفعّل",
+      "current_task": "إدارة الشركة ومراجعة تقارير الأقسام",
+      "jd_file": "ceo.md",
+      "updated_at": ""
+    },
+    {
+      "id": "hr",
+      "name": "Noortje",
+      "department": "الموارد البشرية",
+      "status": "مُعيّنة — الجلسة لم تبدأ",
+      "session_status": "لم تبدأ",
+      "employment_status": "مُعيّنة",
+      "current_task": "مراجعة الأوصاف الوظيفية وتعيين الأدوار الأربعة",
+      "jd_file": "hr.md",
+      "updated_at": ""
+    },
+    {
+      "id": "research",
+      "name": "Nina",
+      "department": "الباحثة",
+      "status": "مُعيّن — الجلسة لم تبدأ",
+      "session_status": "لم تبدأ",
+      "employment_status": "مُعيّن",
+      "current_task": "ملف الوظيفة جاهز · بانتظار تشغيل الجلسة",
+      "jd_file": "research.md",
+      "updated_at": "2026-11-27 2:46 م"
+    },
+    {
+      "id": "suppliers",
+      "name": "Jalal",
+      "department": "باحث الموردين",
+      "status": "مُعيّن — الجلسة لم تبدأ",
+      "session_status": "لم تبدأ",
+      "employment_status": "مُعيّن",
+      "current_task": "ملف الوظيفة جاهز · بانتظار تشغيل الجلسة",
+      "jd_file": "suppliers.md",
+      "updated_at": "2026-11-27 2:46 م"
+    },
+    {
+      "id": "customers",
+      "name": "Yahay",
+      "department": "باحث الشراء",
+      "status": "مُعيّن — الجلسة لم تبدأ",
+      "session_status": "لم تبدأ",
+      "employment_status": "مُعيّن",
+      "current_task": "ملف الوظيفة جاهز · بانتظار تشغيل الجلسة",
+      "jd_file": "customers.md",
+      "updated_at": "2026-11-27 2:46 م"
+    },
+    {
+      "id": "deals",
+      "name": "Maria",
+      "department": "منسقة الصفقات",
+      "status": "مُعيّن — الجلسة لم تبدأ",
+      "session_status": "لم تبدأ",
+      "employment_status": "مُعيّن",
+      "current_task": "ملف الوظيفة جاهز · بانتظار تشغيل الجلسة",
+      "jd_file": "deals.md",
+      "updated_at": "2026-11-27 2:46 م"
+    }
+  ],
+  "events": [
+    {
+      "id": "E-694c48c5-9",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-694c48c5-9",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 1:56 م"
+    },
+    {
+      "id": "E-1795784315253",
+      "type": "owner_decision",
+      "actor": "owner",
+      "task_id": "onboarding-team",
+      "summary": "سجّل المالك ردًا على القرار المطلوب",
+      "occurred_at": "2026-11-27 1:58 م"
+    },
+    {
+      "id": "E-4a9d4d9e-2",
+      "type": "report",
+      "actor": "research",
+      "summary": "أجاب الباحث عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 1:59 م"
+    },
+    {
+      "id": "E-c406e5c1-a",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب مديرة الموارد البشرية عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 1:59 م"
+    },
+    {
+      "id": "E-9bf59800-c",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب مديرة الموارد البشرية عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 1:59 م"
+    },
+    {
+      "id": "E-eccf6138-3",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-eccf6138-3",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 2:05 م"
+    },
+    {
+      "id": "E-f631a10b-9",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب مديرة الموارد البشرية عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 2:21 م"
+    },
+    {
+      "id": "E-5921268f-1",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب مديرة الموارد البشرية عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 2:21 م"
+    },
+    {
+      "id": "E-4ca00f7c-6",
+      "type": "report",
+      "actor": "research",
+      "summary": "أجاب الباحث عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 2:22 م"
+    },
+    {
+      "id": "E-1795786167626",
+      "type": "owner_decision",
+      "actor": "owner",
+      "task_id": "T-eccf6138-3",
+      "summary": "وافق المالك على مرحلة التحقق المكتبي المحدودة",
+      "occurred_at": "2026-11-27 2:29 م"
+    },
+    {
+      "id": "E-1795787210974",
+      "type": "team_hired",
+      "actor": "hr",
+      "task_id": "onboarding-team",
+      "summary": "سُجل تعيين الوظائف الأربعة المعتمدة",
+      "occurred_at": "2026-11-27 2:46 م"
+    },
+    {
+      "id": "E-44ed5a76-8",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-44ed5a76-8",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 2:56 م"
+    },
+    {
+      "id": "E-83d1ec6e-7",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 3:07 م"
+    },
+    {
+      "id": "E-025867a9-c",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-eccf6138-3-verify",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 3:08 م"
+    },
+    {
+      "id": "E-24254741-3",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-eccf6138-3-verify",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 3:09 م"
+    },
+    {
+      "id": "E-3a6115b6-d",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 4:20 م"
+    },
+    {
+      "id": "E-78323863-4",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 4:52 م"
+    },
+    {
+      "id": "E-cff5a0bf-d",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 4:58 م"
+    },
+    {
+      "id": "E-5e4c0cf7-c",
+      "type": "report",
+      "actor": "suppliers",
+      "summary": "أجاب Jalal عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 4:58 م"
+    },
+    {
+      "id": "E-c90f8c60-7",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-3906632",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 5:05 م"
+    },
+    {
+      "id": "E-384490a5-f",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 5:14 م"
+    },
+    {
+      "id": "E-f770c417-1",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 5:15 م"
+    },
+    {
+      "id": "E-6a113eca-4",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-6a113eca-4",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 5:19 م"
+    },
+    {
+      "id": "E-4480f1be-c",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje من سجل مهام المكتب",
+      "occurred_at": "27‏/11‏/2026، 5:21 م"
+    },
+    {
+      "id": "E-527f6f24-0",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje من سجل مهام المكتب",
+      "occurred_at": "27‏/11‏/2026، 5:21 م"
+    },
+    {
+      "id": "E-5ac77b9a-4",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje من سجل مهام المكتب",
+      "occurred_at": "27‏/11‏/2026، 5:21 م"
+    },
+    {
+      "id": "E-fe65ffec-9",
+      "type": "report",
+      "actor": "suppliers",
+      "summary": "أجاب Jalal عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 5:23 م"
+    },
+    {
+      "id": "E-aae50ab9-6",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-aae50ab9-6",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 5:28 م"
+    },
+    {
+      "id": "E-4e15a17b-b",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje من سجل مهام المكتب",
+      "occurred_at": "27‏/11‏/2026، 5:30 م"
+    },
+    {
+      "id": "E-54ec8b14-0",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje من سجل مهام المكتب",
+      "occurred_at": "27‏/11‏/2026، 5:35 م"
+    },
+    {
+      "id": "E-595890d6-1",
+      "type": "report",
+      "actor": "deals",
+      "summary": "أجاب Maria من سجل مهام المكتب",
+      "occurred_at": "27‏/11‏/2026، 5:35 م"
+    },
+    {
+      "id": "E-19b02f5b-d",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-19b02f5b-d",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 5:42 م"
+    },
+    {
+      "id": "E-0f7f2e0b-0",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-0f7f2e0b-0",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 5:45 م"
+    },
+    {
+      "id": "E-3939721c-f",
+      "type": "report",
+      "actor": "research",
+      "summary": "أجاب Nina عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 5:46 م"
+    },
+    {
+      "id": "E-eaed83d4-1",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-eaed83d4-1",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 5:51 م"
+    },
+    {
+      "id": "E-ab1b3c2b-5",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-ab1b3c2b-5",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 5:52 م"
+    },
+    {
+      "id": "E-80956b13-8",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-80956b13-8",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 5:55 م"
+    },
+    {
+      "id": "E-f0a94d97-6",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-f0a94d97-6",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 6:00 م"
+    },
+    {
+      "id": "E-d5fe3133-6",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-d5fe3133-6",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 6:34 م"
+    },
+    {
+      "id": "E-19e59514-b",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-19e59514-b",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 6:37 م"
+    },
+    {
+      "id": "E-59353c54-6",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-59353c54-6",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 6:40 م"
+    },
+    {
+      "id": "E-584a4a77-a",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 7:34 م"
+    },
+    {
+      "id": "E-434f1bef-b",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "27‏/11‏/2026، 7:35 م"
+    },
+    {
+      "id": "E-7a009649-b",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-7a009649-b",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 9:44 م"
+    },
+    {
+      "id": "E-e94e4eb7-f",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-e94e4eb7-f",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 9:47 م"
+    },
+    {
+      "id": "E-2c0f8150-1",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-2c0f8150-1",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 9:55 م"
+    },
+    {
+      "id": "E-e6506fd7-b",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-e6506fd7-b",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "27‏/11‏/2026، 9:56 م"
+    },
+    {
+      "id": "E-272cd7b1-5",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-272cd7b1-5",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "28‏/11‏/2026، 2:36 م"
+    },
+    {
+      "id": "E-b5ded735-c",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-b5ded735-c",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "28‏/11‏/2026، 2:44 م"
+    },
+    {
+      "id": "E-675635d5-0",
+      "type": "report",
+      "actor": "research",
+      "summary": "أجاب Nina عن سؤال المالك",
+      "occurred_at": "28‏/11‏/2026، 2:46 م"
+    },
+    {
+      "id": "E-bcf156c9-a",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje عن سؤال المالك",
+      "occurred_at": "28‏/11‏/2026، 5:04 م"
+    },
+    {
+      "id": "E-shift-morning-2026-11-28",
+      "type": "office_shift_started",
+      "actor": "ceo",
+      "task_id": "T-shift-morning-2026-11-28",
+      "shift_date": "2026-11-28",
+      "summary": "بدأت إحاطة المكتب اليومية عند تشغيل المكتب",
+      "occurred_at": "28‏/11‏/2026، 5:34 م"
+    },
+    {
+      "id": "E-f76c185f-9",
+      "type": "office_shift_morning_report",
+      "actor": "ceo",
+      "task_id": "T-shift-morning-2026-11-28",
+      "shift_date": "2026-11-28",
+      "summary": "اكتمل اجتماع بداية الدوام وحُفظ تقرير الأمس وخطة اليوم",
+      "occurred_at": "28‏/11‏/2026، 5:35 م"
+    },
+    {
+      "id": "E-shift-close-2026-11-28",
+      "type": "office_shift_closing",
+      "actor": "ceo",
+      "task_id": "T-shift-close-2026-11-28",
+      "shift_date": "2026-11-28",
+      "summary": "بدأ إقفال يوم العمل عند إغلاق المكتب",
+      "occurred_at": "28‏/11‏/2026، 5:37 م"
+    },
+    {
+      "id": "E-26ac8250-6",
+      "type": "office_shift_closing_report",
+      "actor": "ceo",
+      "task_id": "T-shift-close-2026-11-28",
+      "shift_date": "2026-11-28",
+      "summary": "اكتمل اجتماع نهاية الدوام وحُفظ تقرير المنجز والمتبقي",
+      "occurred_at": "28‏/11‏/2026، 5:38 م"
+    },
+    {
+      "id": "E-b354d4a6-3",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-b354d4a6-3",
+      "shift_date": "",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "28‏/11‏/2026، 6:14 م"
+    },
+    {
+      "id": "E-email-67d3afa8-d",
+      "type": "email_sent",
+      "actor": "ceo",
+      "task_id": "T-7a009649-b",
+      "report": "office-eaed83d4-1-research.md",
+      "to": "libyason76@gmail.com",
+      "summary": "أرسل المدير التنفيذي تقرير نينا إلى بريد المالك عبر Gmail بعد موافقته",
+      "occurred_at": "28‏/11‏/2026، 6:15 م"
+    },
+    {
+      "id": "E-a47e2133-9",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-a47e2133-9",
+      "shift_date": "",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "28‏/11‏/2026، 6:22 م"
+    },
+    {
+      "id": "E-d954216f-0",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-d954216f-0",
+      "shift_date": "",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "28‏/11‏/2026، 6:35 م"
+    },
+    {
+      "id": "E-email-7b4f1972-4",
+      "type": "email_sent",
+      "actor": "ceo",
+      "task_id": "T-b354d4a6-3",
+      "report": "office-b354d4a6-3-ceo.md",
+      "reports": [
+        "office-b354d4a6-3-ceo.md",
+        "office-b354d4a6-3-research.md",
+        "office-b354d4a6-3-suppliers.md"
+      ],
+      "to": "office@wasitx.com",
+      "summary": "أرسل المدير التنفيذي تقارير المهمة «ارسل لي تقرير نينا عبر البريد office@wasitx.com \nبخصوص خمائر الزبادي و الانزيم» إلى بريد المالك عبر Gmail بعد موافقته",
+      "occurred_at": "28‏/11‏/2026، 6:52 م"
+    },
+    {
+      "id": "E-email-f75654cd-1",
+      "type": "email_sent",
+      "actor": "ceo",
+      "task_id": "T-694c48c5-9",
+      "report": "office-694c48c5-9-ceo.md",
+      "reports": [
+        "office-694c48c5-9-ceo.md",
+        "office-694c48c5-9-research.md",
+        "office-694c48c5-9-suppliers.md"
+      ],
+      "to": "s76fezzani@yahoo.com",
+      "summary": "أرسل المدير التنفيذي تقارير المهمة «alfalfa seed» إلى بريد المالك عبر Gmail بعد موافقته",
+      "occurred_at": "28‏/11‏/2026، 7:03 م"
+    },
+    {
+      "id": "E-email-e2263721-c",
+      "type": "email_sent",
+      "actor": "ceo",
+      "task_id": "T-d954216f-0",
+      "report": "office-d954216f-0-ceo.md",
+      "reports": [
+        "office-d954216f-0-ceo.md",
+        "office-d954216f-0-research.md"
+      ],
+      "to": "info@mlgc-ly.com",
+      "summary": "أرسل المدير التنفيذي تقارير المهمة «ارسل لي اسماء الموظفين بالمكتب عبر البريد info@mlgc-ly.com» إلى بريد المالك عبر Gmail بعد موافقته",
+      "occurred_at": "28‏/11‏/2026، 7:04 م"
+    },
+    {
+      "id": "E-e454ad8a-e",
+      "type": "report",
+      "actor": "ceo",
+      "task_id": "T-e454ad8a-e",
+      "shift_date": "",
+      "summary": "اكتمل التكليف بعد تسليم تقارير الموظفين ومراجعة المدير",
+      "occurred_at": "28‏/11‏/2026، 7:06 م"
+    },
+    {
+      "id": "E-e454ad8a-assignment-fix",
+      "type": "task_assignment_corrected",
+      "actor": "ceo",
+      "task_id": "T-e454ad8a-e",
+      "from": "research",
+      "to": "hr",
+      "summary": "صُحح إسناد تقرير نهاية اليوم من Nina إلى Noortje؛ الجولة الداخلية الموثقة شملت الموظفين الخمسة",
+      "occurred_at": "28‏/11‏/2026، 7:06 م"
+    },
+    {
+      "id": "E-f808765c-a-clarify",
+      "type": "clarification",
+      "actor": "hr",
+      "summary": "طلب Noortje توضيحًا قبل الإجابة",
+      "occurred_at": "28‏/11‏/2026، 7:43 م"
+    },
+    {
+      "id": "E-0eb9300d-2-clarify",
+      "type": "clarification",
+      "actor": "hr",
+      "summary": "طلب Noortje توضيحًا قبل الإجابة",
+      "occurred_at": "28‏/11‏/2026، 7:44 م"
+    },
+    {
+      "id": "E-f808765c-a-owner-answer",
+      "type": "owner_decision",
+      "actor": "owner",
+      "summary": "أجاب المالك عن سؤال Noortje",
+      "occurred_at": "28‏/11‏/2026، 7:53 م"
+    },
+    {
+      "id": "E-f808765c-a",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje بعد توضيح المالك",
+      "occurred_at": "28‏/11‏/2026، 7:53 م"
+    },
+    {
+      "id": "E-0eb9300d-2-owner-answer",
+      "type": "owner_decision",
+      "actor": "owner",
+      "summary": "أجاب المالك عن سؤال Noortje",
+      "occurred_at": "28‏/11‏/2026، 7:53 م"
+    },
+    {
+      "id": "E-0eb9300d-2",
+      "type": "report",
+      "actor": "hr",
+      "summary": "أجاب Noortje بعد توضيح المالك",
+      "occurred_at": "28‏/11‏/2026، 7:53 م"
+    },
+    {
+      "id": "E-shift-morning-2026-11-30",
+      "type": "office_shift_started",
+      "actor": "ceo",
+      "task_id": "T-shift-morning-2026-11-30",
+      "shift_date": "2026-11-30",
+      "summary": "بدأت إحاطة المكتب اليومية عند تشغيل المكتب",
+      "occurred_at": "30‏/11‏/2026، 10:07 ص"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "onboarding-team",
+      "title": "مراجعة الأوصاف الوظيفية وتعيين الأدوار الأربعة",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "2026-11-27",
+      "updated_at": "2026-11-27 2:46 م",
+      "deliverable": "اعتماد وصف كل وظيفة وتجهيز ملفات انضمامها",
+      "blocked_reason": "سُجل التعيين الداخلي؛ جلسات AI لم تبدأ بعد."
+    },
+    {
+      "id": "T-3906632",
+      "title": "alfalfa seed",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "2026-11-27",
+      "updated_at": "27‏/11‏/2026، 5:05 م",
+      "deliverable": "",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-694c48c5-9",
+      "title": "alfalfa seed",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 1:54 م",
+      "updated_at": "28‏/11‏/2026، 7:03 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": "",
+      "email_delivery_status": "sent",
+      "email_sent_at": "28‏/11‏/2026، 7:03 م"
+    },
+    {
+      "id": "T-eccf6138-3",
+      "title": "alfalfa seed\nمن المانيا او بلجيكا او هولندا الي عميل في ليبيا و الستفسار عن امكانية التصدير الي ليبيا و عن عدم وجود موزع",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 2:02 م",
+      "updated_at": "27‏/11‏/2026، 2:05 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-eccf6138-3-verify",
+      "title": "التحقق المكتبي من تصدير بذور البرسيم إلى ليبيا والموردين والوكلاء",
+      "assignee": "research",
+      "priority": "عالية",
+      "deliverable": "متطلبات منشورة بمصادر وروابط؛ موردون ووكلاء محتملون مع بيان ما لم يمكن إثباته؛ مسودة أسئلة للعميل والموردين دون إرسالها.",
+      "created_at": "2026-11-27",
+      "updated_at": "27‏/11‏/2026، 3:09 م",
+      "status": "مكتملة",
+      "auto_start": false,
+      "web_search": true,
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-44ed5a76-8",
+      "title": "ابحث عن المبيدات في المانيا و هولند و بلجيكا لعميل في ليبيا",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 2:51 م",
+      "updated_at": "27‏/11‏/2026، 2:56 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-6a113eca-4",
+      "title": "احتاج للبحث عن مورد او بائع للخيول بعمر من 6 الي 9 \nالمانيا او بلجيكا \nمدرب علي القفز \nالطول 160 سم \nانثي",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 5:18 م",
+      "updated_at": "27‏/11‏/2026، 5:19 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-aae50ab9-6",
+      "title": "احتاج لتقرير عمل عما قام به الموظفين و  قبل ذلك يتوجب علي الاجتماع بهم",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 5:27 م",
+      "updated_at": "27‏/11‏/2026، 5:28 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-19b02f5b-d",
+      "title": "اجتمع بالموظفين",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 5:40 م",
+      "updated_at": "27‏/11‏/2026، 5:42 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-0f7f2e0b-0",
+      "title": "من المالك الي المدير التنفيدي \nكيف نجد الفرصة لاكمال صفقة",
+      "assignee": "deals",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 5:44 م",
+      "updated_at": "27‏/11‏/2026، 5:45 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-eaed83d4-1",
+      "title": "ابحث لي عن شاري لبكثريا التخمير للزبادي او انزيم الاجبان بالجزائر",
+      "assignee": "customers",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 5:49 م",
+      "updated_at": "27‏/11‏/2026، 5:51 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-ab1b3c2b-5",
+      "title": "ارسل لي تقرير يحي علي بريدي الالكتروني info@wasitx.com",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 5:51 م",
+      "updated_at": "27‏/11‏/2026، 5:52 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-80956b13-8",
+      "title": "احتاج منك اجتماع بالموظفين و تقرير سير العمل علي ما تم انجازه و ما زال تحت الانجاز",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 5:53 م",
+      "updated_at": "27‏/11‏/2026، 5:55 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-f0a94d97-6",
+      "title": "اجتماع بالموظفين و تقرير سير العمل",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 5:59 م",
+      "updated_at": "27‏/11‏/2026، 6:00 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-d5fe3133-6",
+      "title": "هل هناك اي اعمال قائمة الان",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 6:33 م",
+      "updated_at": "27‏/11‏/2026، 6:34 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-19e59514-b",
+      "title": "مالذي يحتاج الي موافقة المالك",
+      "assignee": "deals",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 6:36 م",
+      "updated_at": "27‏/11‏/2026، 6:37 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-59353c54-6",
+      "title": "قمت باعداد مسودة للعميل بشان خميرة و اعرضها علي المالك",
+      "assignee": "customers",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 6:39 م",
+      "updated_at": "27‏/11‏/2026، 6:40 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-7a009649-b",
+      "title": "ارسل لي تقرير نينا الخاص بالخميرة الي البريد \noffice@wasitx.com",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 9:44 م",
+      "updated_at": "28‏/11‏/2026، 6:15 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": "",
+      "email_delivery_status": "sent",
+      "email_sent_at": "28‏/11‏/2026، 6:15 م"
+    },
+    {
+      "id": "T-e94e4eb7-f",
+      "title": "هل تم ارسال التقرير",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 9:47 م",
+      "updated_at": "27‏/11‏/2026، 9:47 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-2c0f8150-1",
+      "title": "اجعل الجميع ينصرف و انتهاء دوام العمل لهذا اليوم",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 9:55 م",
+      "updated_at": "27‏/11‏/2026، 9:55 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-e6506fd7-b",
+      "title": "الخطوة التالية والقرار المطلوب: المقصود إنهاء الدوام، فيلزم تسجيل وقت الانصراف وحالة الموظفين عبر قناة المكتب المعتمدة. ",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "27‏/11‏/2026، 9:56 م",
+      "updated_at": "27‏/11‏/2026، 9:56 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-272cd7b1-5",
+      "title": "مرحبا جميع و كيف كان تقرير الامس",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "28‏/11‏/2026، 2:35 م",
+      "updated_at": "28‏/11‏/2026، 2:36 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-b5ded735-c",
+      "title": "احتاج الي مشتري خميرة الزبادي و الانزيم في العراق \nاحتاج تقرير بالخصوص اخبار السوق و المشترين و كيفية التسويق هناك",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "28‏/11‏/2026، 2:41 م",
+      "updated_at": "28‏/11‏/2026، 2:44 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-shift-morning-2026-11-28",
+      "title": "اجتماع بداية الدوام · 2026-11-28",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "28‏/11‏/2026، 5:34 م",
+      "updated_at": "28‏/11‏/2026، 5:35 م",
+      "deliverable": "إفادات الموظفين الخمسة وخلاصة تنفيذية محفوظة في أرشيف المكتب",
+      "blocked_reason": "",
+      "office_shift_phase": "morning",
+      "office_shift_date": "2026-11-28",
+      "auto_start": false
+    },
+    {
+      "id": "T-shift-close-2026-11-28",
+      "title": "اجتماع إقفال الدوام · 2026-11-28",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "28‏/11‏/2026، 5:37 م",
+      "updated_at": "28‏/11‏/2026، 5:38 م",
+      "deliverable": "إفادات الموظفين الخمسة وخلاصة تنفيذية محفوظة في أرشيف المكتب",
+      "blocked_reason": "",
+      "office_shift_phase": "close",
+      "office_shift_date": "2026-11-28",
+      "auto_start": false
+    },
+    {
+      "id": "T-b354d4a6-3",
+      "title": "ارسل لي تقرير نينا عبر البريد office@wasitx.com \nبخصوص خمائر الزبادي و الانزيم",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "28‏/11‏/2026، 6:12 م",
+      "updated_at": "28‏/11‏/2026، 6:52 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": "",
+      "email_delivery_status": "sent",
+      "email_sent_at": "28‏/11‏/2026، 6:52 م"
+    },
+    {
+      "id": "T-a47e2133-9",
+      "title": "لم يصلن البريد الذي طلبته",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "28‏/11‏/2026، 6:22 م",
+      "updated_at": "28‏/11‏/2026، 6:22 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-d954216f-0",
+      "title": "ارسل لي اسماء الموظفين بالمكتب عبر البريد info@mlgc-ly.com",
+      "assignee": "research",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "28‏/11‏/2026، 6:35 م",
+      "updated_at": "28‏/11‏/2026، 7:04 م",
+      "deliverable": "نتيجة موثقة من الموظفين المكلفين",
+      "blocked_reason": "",
+      "email_delivery_status": "sent",
+      "email_sent_at": "28‏/11‏/2026، 7:04 م"
+    },
+    {
+      "id": "T-e454ad8a-e",
+      "title": "ابلغ الموظفين بنهاية اليوم و انتهاء العمل \nاحتاج تقرير عما دار في المكتب لهذا اليوم",
+      "assignee": "hr",
+      "status": "مكتملة",
+      "priority": "عالية",
+      "created_at": "28‏/11‏/2026، 7:06 م",
+      "updated_at": "28‏/11‏/2026، 7:06 م",
+      "deliverable": "خلاصة نهاية اليوم من الموارد البشرية، مستندة إلى إفادات الموظفين الخمسة وسجل إرسال البريد",
+      "blocked_reason": ""
+    },
+    {
+      "id": "T-shift-morning-2026-11-30",
+      "title": "اجتماع بداية الدوام · 2026-11-30",
+      "assignee": "hr",
+      "status": "متوقفة",
+      "priority": "عالية",
+      "created_at": "30‏/11‏/2026، 10:07 ص",
+      "updated_at": "30‏/11‏/2026، 10:07 ص",
+      "deliverable": "إفادات الموظفين الخمسة وخلاصة تنفيذية محفوظة في أرشيف المكتب",
+      "blocked_reason": "توقف التشغيل التلقائي: Error: لم أجد Codex في المسار المثبت على هذا الجهاز.",
+      "office_shift_phase": "morning",
+      "office_shift_date": "2026-11-30",
+      "auto_start": false
+    }
+  ],
+  "needs": [
+    {
+      "id": "business-focus",
+      "task_id": "onboarding-team",
+      "question": "ما أول منتج أو خدمة وسوق تريد أن تبدأ بهما الوساطة؟ وهل لديك طلب أو عرض حقيقي نبدأ منه؟",
+      "context": "يساعد ذلك مديرة الموارد البشرية على تخصيص أوصاف الوظائف وخطة التعيين، ويسمح للباحثين ببدء عمل محدد.",
+      "options": [],
+      "status": "answered",
+      "requested_at": "2026-11-27",
+      "decision": "ماذا حدث مع بذور البرسيم اين التقرير",
+      "decided_at": "2026-11-27 1:58 م"
+    },
+    {
+      "id": "need-libya-alfalfa-verification",
+      "kind": "approval",
+      "task_id": "T-eccf6138-3",
+      "question": "هل توافق على بدء مرحلة تحقق مكتبي محدودة لفرصة بذور البرسيم إلى ليبيا؟",
+      "context": "تشمل مراجعة المصادر العامة المنشورة لمتطلبات الاستيراد، والتحقق المكتبي من الموردين والوكلاء المحتملين، وتجهيز أسئلة للعميل والموردين. لا تشمل إرسال رسائل أو إجراء اتصالات أو التزامًا ماليًا؛ كل تواصل خارجي يحتاج موافقتك لكل مرة.",
+      "options": [
+        "approved",
+        "rejected"
+      ],
+      "status": "approved",
+      "requested_at": "27‏/11‏/2026، 2:22 م",
+      "decision": "وافق المالك على مرحلة التحقق المكتبي المحدودة",
+      "decided_at": "2026-11-27 2:29 م",
+      "follow_up_task": {
+        "id": "T-eccf6138-3-verify",
+        "title": "التحقق المكتبي من تصدير بذور البرسيم إلى ليبيا والموردين والوكلاء",
+        "assignee": "research",
+        "priority": "عالية",
+        "deliverable": "متطلبات منشورة بمصادر وروابط؛ موردون ووكلاء محتملون مع بيان ما لم يمكن إثباته؛ مسودة أسئلة للعميل والموردين دون إرسالها."
+      },
+      "decision_status": "approved"
+    },
+    {
+      "id": "employee-clarification-f808765c-a",
+      "kind": "employee_clarification",
+      "employee_id": "hr",
+      "employee_name": "Noortje",
+      "run_id": "f808765c-a",
+      "original_question": "احتاج اجتماع نهاية اليوم و الملخص و ارسال التقرير بالبريد",
+      "web_search": false,
+      "question": "إلى أي عنوان بريد إلكتروني أرسل تقرير اجتماع نهاية اليوم وملخصه؟",
+      "context": "سؤال المالك: احتاج اجتماع نهاية اليوم و الملخص و ارسال التقرير بالبريد",
+      "status": "answered",
+      "requested_at": "28‏/11‏/2026، 7:43 م",
+      "decision": "office@wasitx.com",
+      "decided_at": "28‏/11‏/2026، 7:53 م"
+    },
+    {
+      "id": "employee-clarification-0eb9300d-2",
+      "kind": "employee_clarification",
+      "employee_id": "hr",
+      "employee_name": "Noortje",
+      "run_id": "0eb9300d-2",
+      "original_question": "\noffice@wasitx.com ",
+      "web_search": false,
+      "question": "ما المطلوب بخصوص office@wasitx.com تحديدًا؟",
+      "context": "سؤال المالك: office@wasitx.com",
+      "status": "answered",
+      "requested_at": "28‏/11‏/2026، 7:44 م",
+      "decision": "الغي هذا الطلب",
+      "decided_at": "28‏/11‏/2026، 7:53 م"
+    }
+  ],
+  "recent": [
+    {
+      "task_id": "T-694c48c5-9",
+      "title": "alfalfa seed",
+      "files": [
+        "team/reports/office-694c48c5-9-ceo.md",
+        "team/reports/office-694c48c5-9-research.md",
+        "team/reports/office-694c48c5-9-suppliers.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 1:56 م"
+    },
+    {
+      "task_id": "T-eccf6138-3",
+      "title": "alfalfa seed\nمن المانيا او بلجيكا او هولندا الي عميل في ليبيا و الستفسار عن امكانية التصدير الي ليبيا و عن عدم وجود موزع",
+      "files": [
+        "team/reports/office-eccf6138-3-ceo.md",
+        "team/reports/office-eccf6138-3-research.md",
+        "team/reports/office-eccf6138-3-suppliers.md",
+        "team/reports/office-eccf6138-3-customers.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 2:05 م"
+    },
+    {
+      "task_id": "onboarding-team",
+      "title": "تعيين فريق الوساطة",
+      "files": [
+        "team/jd/"
+      ],
+      "completed_at": "2026-11-27 2:46 م"
+    },
+    {
+      "task_id": "T-44ed5a76-8",
+      "title": "ابحث عن المبيدات في المانيا و هولند و بلجيكا لعميل في ليبيا",
+      "files": [
+        "team/reports/office-44ed5a76-8-ceo.md",
+        "team/reports/office-44ed5a76-8-research.md",
+        "team/reports/office-44ed5a76-8-suppliers.md",
+        "team/reports/office-44ed5a76-8-customers.md",
+        "team/reports/office-44ed5a76-8-deals.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 2:56 م"
+    },
+    {
+      "task_id": "T-eccf6138-3-verify",
+      "title": "التحقق المكتبي من تصدير بذور البرسيم إلى ليبيا والموردين والوكلاء\n\nالتسليم المطلوب: متطلبات منشورة بمصادر وروابط؛ موردون",
+      "files": [
+        "team/reports/office-025867a9-c-ceo.md",
+        "team/reports/office-025867a9-c-research.md",
+        "team/reports/office-025867a9-c-suppliers.md",
+        "team/reports/office-025867a9-c-customers.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 3:08 م"
+    },
+    {
+      "task_id": "T-eccf6138-3-verify",
+      "title": "التحقق المكتبي من تصدير بذور البرسيم إلى ليبيا والموردين والوكلاء\n\nالتسليم المطلوب: متطلبات منشورة بمصادر وروابط؛ موردون",
+      "files": [
+        "team/reports/office-24254741-3-ceo.md",
+        "team/reports/office-24254741-3-research.md",
+        "team/reports/office-24254741-3-suppliers.md",
+        "team/reports/office-24254741-3-customers.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 3:09 م"
+    },
+    {
+      "task_id": "T-3906632",
+      "title": "alfalfa seed\n\nالتسليم المطلوب: تقرير واضح وملفات التسليم",
+      "files": [
+        "team/reports/office-c90f8c60-7-ceo.md",
+        "team/reports/office-c90f8c60-7-research.md",
+        "team/reports/office-c90f8c60-7-suppliers.md",
+        "team/reports/office-c90f8c60-7-customers.md",
+        "team/reports/office-c90f8c60-7-deals.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 5:05 م"
+    },
+    {
+      "task_id": "T-6a113eca-4",
+      "title": "احتاج للبحث عن مورد او بائع للخيول بعمر من 6 الي 9 \nالمانيا او بلجيكا \nمدرب علي القفز \nالطول 160 سم \nانثي",
+      "files": [
+        "team/reports/office-6a113eca-4-ceo.md",
+        "team/reports/office-6a113eca-4-research.md",
+        "team/reports/office-6a113eca-4-suppliers.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 5:19 م"
+    },
+    {
+      "task_id": "T-aae50ab9-6",
+      "title": "احتاج لتقرير عمل عما قام به الموظفين و  قبل ذلك يتوجب علي الاجتماع بهم",
+      "files": [
+        "team/reports/office-aae50ab9-6-ceo.md",
+        "team/reports/office-aae50ab9-6-hr.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 5:28 م"
+    },
+    {
+      "task_id": "T-19b02f5b-d",
+      "title": "اجتمع بالموظفين",
+      "files": [
+        "team/reports/office-19b02f5b-d-ceo.md",
+        "team/reports/office-19b02f5b-d-hr.md",
+        "team/reports/office-19b02f5b-d-research.md",
+        "team/reports/office-19b02f5b-d-suppliers.md",
+        "team/reports/office-19b02f5b-d-customers.md",
+        "team/reports/office-19b02f5b-d-deals.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 5:42 م"
+    },
+    {
+      "task_id": "T-0f7f2e0b-0",
+      "title": "من المالك الي المدير التنفيدي \nكيف نجد الفرصة لاكمال صفقة",
+      "files": [
+        "team/reports/office-0f7f2e0b-0-ceo.md",
+        "team/reports/office-0f7f2e0b-0-deals.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 5:45 م"
+    },
+    {
+      "task_id": "T-eaed83d4-1",
+      "title": "ابحث لي عن شاري لبكثريا التخمير للزبادي او انزيم الاجبان بالجزائر",
+      "files": [
+        "team/reports/office-eaed83d4-1-ceo.md",
+        "team/reports/office-eaed83d4-1-customers.md",
+        "team/reports/office-eaed83d4-1-research.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 5:51 م"
+    },
+    {
+      "task_id": "T-ab1b3c2b-5",
+      "title": "ارسل لي تقرير يحي علي بريدي الالكتروني info@wasitx.com",
+      "files": [
+        "team/reports/office-ab1b3c2b-5-ceo.md",
+        "team/reports/office-ab1b3c2b-5-research.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 5:52 م"
+    },
+    {
+      "task_id": "T-80956b13-8",
+      "title": "احتاج منك اجتماع بالموظفين و تقرير سير العمل علي ما تم انجازه و ما زال تحت الانجاز",
+      "files": [
+        "team/reports/office-80956b13-8-ceo.md",
+        "team/reports/office-80956b13-8-hr.md",
+        "team/reports/office-80956b13-8-research.md",
+        "team/reports/office-80956b13-8-suppliers.md",
+        "team/reports/office-80956b13-8-customers.md",
+        "team/reports/office-80956b13-8-deals.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 5:55 م"
+    },
+    {
+      "task_id": "T-f0a94d97-6",
+      "title": "اجتماع بالموظفين و تقرير سير العمل",
+      "files": [
+        "team/reports/office-f0a94d97-6-ceo.md",
+        "team/reports/office-f0a94d97-6-hr.md",
+        "team/reports/office-f0a94d97-6-research.md",
+        "team/reports/office-f0a94d97-6-suppliers.md",
+        "team/reports/office-f0a94d97-6-customers.md",
+        "team/reports/office-f0a94d97-6-deals.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 6:00 م"
+    },
+    {
+      "task_id": "T-d5fe3133-6",
+      "title": "هل هناك اي اعمال قائمة الان",
+      "files": [
+        "team/reports/office-d5fe3133-6-ceo.md",
+        "team/reports/office-d5fe3133-6-research.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 6:34 م"
+    },
+    {
+      "task_id": "T-19e59514-b",
+      "title": "مالذي يحتاج الي موافقة المالك",
+      "files": [
+        "team/reports/office-19e59514-b-ceo.md",
+        "team/reports/office-19e59514-b-deals.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 6:37 م"
+    },
+    {
+      "task_id": "T-59353c54-6",
+      "title": "قمت باعداد مسودة للعميل بشان خميرة و اعرضها علي المالك",
+      "files": [
+        "team/reports/office-59353c54-6-ceo.md",
+        "team/reports/office-59353c54-6-customers.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 6:40 م"
+    },
+    {
+      "task_id": "T-7a009649-b",
+      "title": "ارسل لي تقرير نينا الخاص بالخميرة الي البريد \noffice@wasitx.com",
+      "files": [
+        "team/reports/office-7a009649-b-ceo.md",
+        "team/reports/office-7a009649-b-research.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 9:44 م"
+    },
+    {
+      "task_id": "T-e94e4eb7-f",
+      "title": "هل تم ارسال التقرير",
+      "files": [
+        "team/reports/office-e94e4eb7-f-ceo.md",
+        "team/reports/office-e94e4eb7-f-research.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 9:47 م"
+    },
+    {
+      "task_id": "T-2c0f8150-1",
+      "title": "اجعل الجميع ينصرف و انتهاء دوام العمل لهذا اليوم",
+      "files": [
+        "team/reports/office-2c0f8150-1-ceo.md",
+        "team/reports/office-2c0f8150-1-research.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 9:55 م"
+    },
+    {
+      "task_id": "T-e6506fd7-b",
+      "title": "الخطوة التالية والقرار المطلوب: المقصود إنهاء الدوام، فيلزم تسجيل وقت الانصراف وحالة الموظفين عبر قناة المكتب المعتمدة. ",
+      "files": [
+        "team/reports/office-e6506fd7-b-ceo.md",
+        "team/reports/office-e6506fd7-b-hr.md"
+      ],
+      "completed_at": "27‏/11‏/2026، 9:56 م"
+    },
+    {
+      "task_id": "T-272cd7b1-5",
+      "title": "مرحبا جميع و كيف كان تقرير الامس",
+      "files": [
+        "team/reports/office-272cd7b1-5-ceo.md",
+        "team/reports/office-272cd7b1-5-research.md"
+      ],
+      "completed_at": "28‏/11‏/2026، 2:36 م"
+    },
+    {
+      "task_id": "T-b5ded735-c",
+      "title": "احتاج الي مشتري خميرة الزبادي و الانزيم في العراق \nاحتاج تقرير بالخصوص اخبار السوق و المشترين و كيفية التسويق هناك",
+      "files": [
+        "team/reports/office-b5ded735-c-ceo.md",
+        "team/reports/office-b5ded735-c-research.md",
+        "team/reports/office-b5ded735-c-customers.md",
+        "team/reports/office-b5ded735-c-suppliers.md"
+      ],
+      "completed_at": "28‏/11‏/2026، 2:44 م"
+    },
+    {
+      "task_id": "T-shift-morning-2026-11-28",
+      "title": "اجتماع داخلي يومي للفريق — اجتماع بداية الدوام: تقرير إنجازات 2026-11-27 وخطة عمل 2026-11-28. استدعِ الموظفين الخمسة واح",
+      "files": [
+        "team/reports/office-f76c185f-9-ceo.md",
+        "team/reports/office-f76c185f-9-hr.md",
+        "team/reports/office-f76c185f-9-research.md",
+        "team/reports/office-f76c185f-9-suppliers.md",
+        "team/reports/office-f76c185f-9-customers.md",
+        "team/reports/office-f76c185f-9-deals.md"
+      ],
+      "completed_at": "28‏/11‏/2026، 5:35 م"
+    },
+    {
+      "task_id": "T-shift-close-2026-11-28",
+      "title": "اجتماع داخلي يومي للفريق — اجتماع نهاية الدوام: ما أُنجز وما بقي في 2026-11-28. استدعِ الموظفين الخمسة واحدًا واحدًا، وا",
+      "files": [
+        "team/reports/office-26ac8250-6-ceo.md",
+        "team/reports/office-26ac8250-6-hr.md",
+        "team/reports/office-26ac8250-6-research.md",
+        "team/reports/office-26ac8250-6-suppliers.md",
+        "team/reports/office-26ac8250-6-customers.md",
+        "team/reports/office-26ac8250-6-deals.md"
+      ],
+      "completed_at": "28‏/11‏/2026، 5:38 م"
+    },
+    {
+      "task_id": "T-b354d4a6-3",
+      "title": "ارسل لي تقرير نينا عبر البريد office@wasitx.com \nبخصوص خمائر الزبادي و الانزيم",
+      "files": [
+        "team/reports/office-b354d4a6-3-ceo.md",
+        "team/reports/office-b354d4a6-3-research.md",
+        "team/reports/office-b354d4a6-3-suppliers.md"
+      ],
+      "completed_at": "28‏/11‏/2026، 6:14 م"
+    },
+    {
+      "task_id": "T-a47e2133-9",
+      "title": "لم يصلن البريد الذي طلبته",
+      "files": [
+        "team/reports/office-a47e2133-9-ceo.md",
+        "team/reports/office-a47e2133-9-research.md"
+      ],
+      "completed_at": "28‏/11‏/2026، 6:22 م"
+    },
+    {
+      "task_id": "T-d954216f-0",
+      "title": "ارسل لي اسماء الموظفين بالمكتب عبر البريد info@mlgc-ly.com",
+      "files": [
+        "team/reports/office-d954216f-0-ceo.md",
+        "team/reports/office-d954216f-0-research.md"
+      ],
+      "completed_at": "28‏/11‏/2026، 6:35 م"
+    },
+    {
+      "task_id": "T-e454ad8a-e",
+      "title": "ابلغ الموظفين بنهاية اليوم و انتهاء العمل \nاحتاج تقرير عما دار في المكتب لهذا اليوم",
+      "files": [
+        "team/reports/office-e454ad8a-e-ceo.md",
+        "team/reports/office-e454ad8a-e-hr.md"
+      ],
+      "completed_at": "28‏/11‏/2026، 7:06 م"
+    }
+  ]
+}

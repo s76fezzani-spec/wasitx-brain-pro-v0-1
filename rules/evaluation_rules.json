@@ -1,0 +1,26 @@
+{
+  "version": "0.1",
+  "criteria_weights": {
+    "price": 1,
+    "quality": 1,
+    "moq": 1,
+    "availability": 1,
+    "export_capability": 1,
+    "payment_terms": 1,
+    "lead_time": 1,
+    "reliability": 1,
+    "response_speed": 1,
+    "reputation": 1,
+    "historical_relationship": 1,
+    "commission": 1,
+    "success_probability": 1
+  },
+  "recommendation_thresholds": {
+    "strong_candidate": 85,
+    "candidate": 75
+  },
+  "risk_thresholds": {
+    "low_max": 33,
+    "medium_max": 66
+  }
+}

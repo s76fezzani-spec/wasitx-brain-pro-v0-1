@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WASITx Opportunity",
+  "type": "object",
+  "required": [
+    "id",
+    "status",
+    "created_at",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "client_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supplier_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "product": {
+      "type": "object"
+    },
+    "quantity": {
+      "type": "object"
+    },
+    "commercial": {
+      "type": "object"
+    },
+    "market": {
+      "type": "object"
+    },
+    "requirements": {
+      "type": "object"
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "agreements": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "communications": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "learning": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "project": "WASITx Brain",
+  "version": "0.1",
+  "local_first": true,
+  "human_final_authority": true,
+  "disclosure_requires_human_approval": true,
+  "no_unconfirmed_promises": true,
+  "no_automatic_core_rule_changes": true,
+  "serious_search_requires_qualified_request": true,
+  "preserve_history": true,
+  "commission_is_core_business_factor": true,
+  "log_disclosures": true,
+  "critical_request_fields": [
+    {
+      "key": "product_specification",
+      "label": "Exact product specification",
+      "input_patterns": [
+        "specification",
+        "specifications",
+        "specs",
+        "المواصفات"
+      ]
+    },
+    {
+      "key": "brand_manufacturer",
+      "label": "Brand/manufacturer",
+      "input_patterns": [
+        "brand",
+        "manufacturer",
+        "العلامة التجارية",
+        "المصنّع",
+        "المصنع"
+      ]
+    },
+    {
+      "key": "packaging",
+      "label": "Packaging",
+      "input_patterns": [
+        "packaging",
+        "package",
+        "التعبئة",
+        "التغليف"
+      ]
+    },
+    {
+      "key": "delivery_date",
+      "label": "Required delivery date",
+      "input_patterns": [
+        "delivery date",
+        "deliver by",
+        "موعد التسليم",
+        "تاريخ التسليم"
+      ]
+    },
+    {
+      "key": "target_price",
+      "label": "Target price",
+      "input_patterns": [
+        "target price",
+        "budget",
+        "السعر المستهدف",
+        "الميزانية"
+      ]
+    },
+    {
+      "key": "required_documents",
+      "label": "Required documents",
+      "input_patterns": [
+        "required documents",
+        "documents",
+        "المستندات المطلوبة",
+        "الوثائق المطلوبة"
+      ]
+    },
+    {
+      "key": "payment_terms",
+      "label": "Payment terms",
+      "input_patterns": [
+        "payment terms",
+        "payment",
+        "شروط الدفع",
+        "طريقة الدفع"
+      ]
+    }
+  ],
+  "request_profiles": {
+    "livestock": {
+      "detection_terms": [
+        "cattle", "cow", "cows", "calf", "calves", "livestock",
+        "أبقار", "بقرة", "عجول", "عجل", "هولشتاين", "هولستين"
+      ],
+      "critical_request_fields": [
+        {
+          "key": "product_specification",
+          "label": "Breed/specification",
+          "input_patterns": ["breed", "السلالة", "المواصفات", "specification"]
+        },
+        {
+          "key": "age",
+          "label": "Required age",
+          "input_patterns": ["age", "العمر"]
+        },
+        {
+          "key": "quantity",
+          "label": "Quantity",
+          "input_patterns": ["quantity", "الكمية"]
+        },
+        {
+          "key": "destination",
+          "label": "Destination",
+          "input_patterns": ["destination", "الوجهة", "إلى"]
+        },
+        {
+          "key": "purpose",
+          "label": "Intended use",
+          "input_patterns": ["purpose", "intended use", "أغراض التربية", "الغرض"]
+        },
+        {
+          "key": "delivery_date",
+          "label": "Required delivery timeframe",
+          "input_patterns": ["delivery date", "delivery timeframe", "موعد التسليم المطلوب", "موعد التسليم", "تاريخ التسليم"]
+        }
+      ]
+    }
+  }
+}

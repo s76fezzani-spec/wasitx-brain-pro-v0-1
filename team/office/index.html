@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2e">
+  <title>مكتب الوساطة التجارية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="immersive">
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">و</div><div><strong>مكتب الوساطة</strong><small>مساحة تشغيل الفريق</small></div></div>
+      <div class="workspace-tag"><span class="pulse"></span> المكتب <b id="connection-state">جار الاتصال</b></div>
+      <nav class="nav" aria-label="القائمة الرئيسية">
+        <a class="active" href="#office"><span>▦</span> المكتب <em>01</em></a>
+        <a href="#team"><span>♙</span> الموظفون <em id="nav-staff-count">—</em></a>
+        <a href="#tasks"><span>▤</span> المهام <em id="nav-task-count">—</em></a>
+        <a href="#reports"><span>▧</span> التقارير <em id="nav-report-count">—</em></a>
+        <a href="#needs"><span>◉</span> ينتظرك <em id="nav-needs-count">—</em></a>
+        <a href="#email-settings"><span>✉</span> البريد <em>Gmail</em></a>
+        <a href="#whatsapp-settings"><span>◉</span> واتساب <em>إعداد</em></a>
+        <a href="#roles"><span>▣</span> الأوصاف الوظيفية <em>JD</em></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="local-note"><span class="shield">✓</span><div><b>تشغيل بإذنك</b><small>الاجتماع اليومي آلي؛ سائر المهام بإذنك</small></div></div>
+        <button id="refresh-btn" class="side-action"><span>↻</span> تحديث اللوحة</button>
+        <div class="owner-mini"><div class="owner-avatar">م</div><div><b>المالك</b><small>يتواصل مع المدير التنفيذي</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
+
+    <main class="main" id="office">
+      <header class="topbar">
+        <div class="crumb">مساحة العمل <span>/</span> <b>المكتب الافتراضي</b></div>
+        <div class="top-actions"><div id="last-updated" class="updated"><span class="pulse"></span> جارٍ تحميل اللوحة…</div><button id="import-btn" class="quiet-btn">استيراد اللوحة</button><input id="import-file" type="file" accept="application/json,.json" hidden><button id="export-btn" class="quiet-btn">حفظ ملف اللوحة</button><button id="add-task-open" class="primary-btn"><span>＋</span> مهمة جديدة</button></div>
+      </header>
+
+            <section class="office-scene" id="office-scene" aria-label="المكتب المرئي">
+        <div class="scene-topline"><div><div class="scene-kicker"><span class="live-light"></span> المكتب الآن</div><h1>فريقك في مكان واحد</h1><p>اضغط على وجه الموظف ليقف ويحييك، ثم اسأله أو أسند إليه مهمة. اسحب المهمة الجاهزة إلى مكتبه لتغيير المسؤول.</p></div><button id="show-dashboard" class="scene-dashboard-btn">لوحة الإدارة <span>←</span></button><a id="office-approval-link" href="#needs" class="office-approval-link" hidden>ينتظرك قرار <b id="office-approval-count">0</b></a></div>
+          <div class="room-frame"><div class="room-backdrop" id="room-backdrop-a" aria-hidden="true"></div><div class="room-backdrop" id="room-backdrop-b" aria-hidden="true"></div><div class="room-back-wall"><div class="room-window"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wall-shelf"><span></span><span></span><span></span></div><div class="room-clock">◷</div><div class="room-sign">WASIT<span>×</span></div></div><div class="room-floor"><div class="floor-rug"></div><div class="floor-plant plant-left"><i></i><b></b></div><div class="floor-plant plant-right"><i></i><b></b></div></div><div class="office-floor" id="office-floor"></div><div class="room-glass-edge"></div><div class="room-caption"><span class="live-light"></span> مساحة العمل · الوساطة التجارية <span class="caption-sep">•</span> ٦ مقاعد للفريق</div></div>
+        <div class="scene-detail" id="scene-detail" aria-live="polite"></div>
+      </section>
+      <section class="control-center" id="commands"><div class="section-head"><div><div class="section-kicker">تواصل مباشر</div><h2>مركز أوامر المكتب</h2><p>التكليفات والأسئلة التي تضيفها تبدأ عند الإرسال؛ الاجتماع اليومي يعمل تلقائيًا.</p></div><span class="live-tag"><i></i> التقارير اليومية في أرشيف المكتب</span></div><div class="command-grid"><form id="company-task-form" class="command-card"><h3>تكليف المدير التنفيذي</h3><p>يختار المدير الموظفين المناسبين ويمرر المهمة بالتتابع.</p><label>ما المهمة التي تريدها؟<textarea name="prompt" required rows="4" placeholder="اكتب المطلوب بالتفصيل…"></textarea></label><label class="check-line"><input type="checkbox" name="web_search"> اسمح بالبحث على الويب لهذه المهمة</label><button class="primary-btn" type="submit">أرسل التكليف للمدير</button><div class="saved-task-run"><label>أو شغّل مهمة محفوظة<select id="saved-task-select"></select></label><button type="button" id="run-saved-task" class="secondary-btn">ابدأ المهمة المحددة</button></div></form><form id="employee-question-form" class="command-card"><h3>سؤال موظف بعينه</h3><p>سؤالك يذهب إلى الموظف الذي تختاره.</p><label>الموظف<select name="employee" required></select></label><label>سؤالك<textarea name="prompt" required rows="3" placeholder="اكتب سؤالك…"></textarea></label><label class="check-line"><input type="checkbox" name="web_search"> اسمح له بالبحث على الويب</label><button class="secondary-btn" type="submit">اسأل الموظف</button></form><form id="local-search-form" class="command-card"><h3>البحث في المكتب</h3><p>بحث في الموظفين والمهام والتقارير المحفوظة.</p><label>كلمة البحث<input name="query" required placeholder="اسم، منتج، مورد…"></label><button class="secondary-btn" type="submit">ابحث</button></form></div><div id="command-output" class="command-output" aria-live="polite"><div class="output-empty">ستظهر هنا حالة العمل وردود الموظفين.</div></div><p class="privacy-note">عند الإرسال فقط، يذهب نصك ووصف الموظف إلى Codex المسجل على هذا الجهاز. خيار البحث على الويب منفصل لكل مهمة.</p></section>
+      <section class="welcome">
+        <div class="welcome-copy"><div class="eyebrow"><span class="spark">✦</span> مكتب المدير التنفيذي</div><h1>أهلًا بك في مكتبك<span class="gold-dot">.</span></h1><p>تابع فريقك، راجع الأوصاف الوظيفية، واطّلع على ما ينتظر قرارك من مكان واحد.</p><div class="welcome-chips"><span>وساطة تجارية</span><span>٤–٦ ساعات متاحة للمالك</span><span>إدارة بموافقتك</span></div></div>
+        <div class="welcome-art" aria-hidden="true"><div class="sun"></div><div class="office-window"><i></i><i></i><i></i><i></i></div><div class="desk"></div><div class="plant">♧</div><div class="coffee">◉</div></div>
+        <div class="welcome-foot"><span>●</span> اجتماع آلي عند بدء التشغيل وإقفال عند إغلاق المكتب <b>·</b> التقارير محفوظة داخليًا</div>
+      </section>
+
+      <section class="stats" aria-label="ملخص الفريق">
+        <article class="stat-card"><div class="stat-icon navy">♙</div><div><small>الفريق المعتمد</small><strong id="stat-approved">—</strong></div><span class="stat-caption">مديرة الموارد البشرية + ٤ وظائف</span></article>
+        <article class="stat-card"><div class="stat-icon teal">✓</div><div><small>جلسات مفعّلة</small><strong id="stat-active">—</strong></div><span class="stat-caption">تظهر بعد تشغيل الموظف</span></article>
+        <article class="stat-card"><div class="stat-icon amber">⌑</div><div><small>وظائف شاغرة</small><strong id="stat-vacancies">—</strong></div><span class="stat-caption">بمتابعة الموارد البشرية</span></article>
+        <article class="stat-card"><div class="stat-icon rose">◉</div><div><small>قرارات تنتظرك</small><strong id="stat-needs">—</strong></div><span class="stat-caption">موافقتك لكل مرة</span></article>
+      </section>
+
+      <div class="content-grid">
+        <div class="primary-column">
+          <section class="panel team-panel" id="team">
+            <div class="section-head"><div><div class="section-kicker">فريقك</div><h2>الموظفون والمكاتب</h2><p>كل بطاقة توضح الدور وحالة التعيين وتشغيل الجلسة.</p></div><a class="text-link" href="#roles">عرض الأوصاف <span>←</span></a></div>
+            <div id="staff-grid" class="staff-grid"><div class="loading">جارٍ تحميل الفريق…</div></div>
+          </section>
+
+          <section class="panel tasks-panel" id="tasks">
+            <div class="section-head"><div><div class="section-kicker">سير العمل</div><h2>المهام الحالية</h2><p>اسحب المهمة الجاهزة إلى مكتب الموظف لإسنادها؛ لن يبدأ التنفيذ حتى تطلبه.</p></div><button id="add-task-open-2" class="quiet-btn">＋ إضافة مهمة</button></div>
+            <div class="shift-routine"><div><b>اجتماع يومي تلقائي</b><p>عند تشغيل المكتب: إنجازات اليوم السابق وخطة اليوم. وعند إغلاق صفحة المكتب: ما أُنجز اليوم وما بقي. تُحفظ الإفادات والخلاصة في أرشيف التقارير؛ لا تُرسل خارجيًا.</p><span id="shift-routine-status" aria-live="polite">بانتظار حالة الاجتماع…</span></div><div class="shift-routine-actions"><button id="start-shift-btn" class="quiet-btn" type="button">ابدأ اجتماع اليوم</button><button id="end-shift-btn" class="quiet-btn" type="button">إنهاء الدوام وحفظ التقرير</button></div></div>
+            <section id="daily-shift-report" class="daily-shift-report" hidden><div class="daily-shift-report-head"><b id="daily-shift-report-title">ملخص المدير التنفيذي</b><small id="daily-shift-report-date"></small></div><div id="daily-shift-report-content" class="output-markdown" dir="rtl"></div></section>
+            <div class="task-columns"><div class="task-col"><div class="col-head"><span class="col-dot todo"></span> جاهزة <b id="count-ready">0</b></div><div id="tasks-ready" class="task-list"></div></div><div class="task-col"><div class="col-head"><span class="col-dot doing"></span> قيد العمل <b id="count-doing">0</b></div><div id="tasks-doing" class="task-list"></div></div><div class="task-col"><div class="col-head"><span class="col-dot blocked"></span> تحتاج متابعة <b id="count-blocked">0</b></div><div id="tasks-blocked" class="task-list"></div></div></div>
+            <section class="task-detail-panel" id="task-detail-panel" hidden aria-live="polite"></section>
+          </section>
+
+          <section class="panel reports-panel" id="reports">
+            <div class="section-head"><div><div class="section-kicker">الأرشيف</div><h2>التقارير المحفوظة</h2><p>كل تسليم وإجابة موظف محفوظة هنا للفتح والرجوع لاحقًا.</p></div><span class="count-pill" id="reports-count">0 تقرير</span></div>
+            <div class="reports-toolbar"><label>ابحث في الأرشيف<input id="report-search" type="search" placeholder="عنوان المهمة أو الموظف…"></label><label>نوع التقرير<select id="report-type-filter"><option value="all">كل التقارير</option><option value="task">تسليمات المهام</option><option value="question">إجابات الموظفين</option></select></label></div>
+            <div class="reports-layout"><div class="reports-list" id="reports-list" aria-label="قائمة التقارير"></div><article class="report-reader" id="report-reader" aria-live="polite"><div class="report-reader-empty"><span>▤</span><b>اختاري تقريرًا من الأرشيف</b><p>سيظهر هنا محتواه كاملًا مع تقارير الأقسام المرتبطة به.</p></div></article></div>
+          </section>
+
+          <section class="panel roles-panel" id="roles">
+            <div class="section-head"><div><div class="section-kicker">دليل الفريق</div><h2>الأوصاف الوظيفية</h2><p>راجعي الوصف قبل تعيين كل موظف وبدء جلسته.</p></div><span class="count-pill">٦ ملفات</span></div>
+            <div id="roles-grid" class="roles-grid"><div class="loading">جارٍ تحميل الأوصاف…</div></div>
+          </section>
+        </div>
+
+        <aside class="right-column">
+          <section class="panel needs-panel" id="needs">
+            <div class="section-head compact"><div><div class="section-kicker">مساحتك</div><h2>ينتظرك</h2></div><span class="need-badge" id="needs-badge">0</span></div>
+            <p class="panel-intro">قرارات ومعلومات لا يتقدم العمل قبلها.</p>
+            <div id="needs-list" class="needs-list"><div class="loading">جارٍ التحميل…</div></div>
+          </section>
+          <section class="panel email-panel" id="email-settings">
+            <div class="section-head compact"><div><div class="section-kicker">صندوق الوارد</div><h2>بريد Gmail</h2></div><span id="email-connection-badge" class="mail-badge">غير مربوط</span></div>
+            <p class="panel-intro">حساب Gmail الرسمي للمكتب لاستقبال الرسائل وإرسال التقارير بعد موافقتك.</p>
+            <form id="email-settings-form" class="email-settings-form">
+              <label>عنوان Gmail<input name="email" type="email" autocomplete="username" value="libyason76@gmail.com" required></label>
+              <label>كلمة مرور تطبيق Google<input name="password" type="password" autocomplete="new-password" placeholder="أدخل كلمة مرور تطبيق Gmail"></label>
+              <small>تُحفظ كلمة مرور التطبيق مشفّرة على هذا الكمبيوتر، وتُستخدم لاستقبال البريد وإرسال التقارير. يلزم تفعيل التحقّق بخطوتين، ثم إنشاء كلمة مرور تطبيق من <a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener noreferrer">أمان حساب Google</a>.</small>
+              <button class="secondary-btn" type="submit">حفظ إعداد Gmail</button>
+            </form>
+            <div class="mail-actions"><button id="email-refresh-btn" class="quiet-btn" type="button">تحديث الوارد</button><span id="email-last-check"></span></div>
+            <div id="email-inbox" class="email-inbox"><div class="empty-small">احفظ إعداد Gmail ثم حدّث الوارد.</div></div>
+            <div id="email-send-card" class="email-send-card">
+              <button id="email-send-card-dismiss" class="email-card-dismiss" type="button" aria-label="إخفاء خانة إرسال التقرير" title="إخفاء">×</button>
+              <label class="email-report-select-label">اختر التقرير المحفوظ<select id="email-report-select"></select></label>
+              <div><b id="email-report-title">إرسال تقرير محفوظ عبر Gmail</b><p id="email-report-description">ستُرسل ملفات التقرير المرتبطة بالمهمة المختارة.</p></div>
+              <label class="email-report-to-label">البريد المستلم<input id="email-report-to" type="email" inputmode="email" autocomplete="email" placeholder="يُستخرج من المهمة، ويمكنك تغييره" required></label>
+              <button id="send-nina-report-btn" class="secondary-btn" type="button">مراجعة وإرسال</button>
+              <div id="email-send-status" class="email-send-status" aria-live="polite">سيطلب المكتب تأكيدك قبل الإرسال.</div>
+            </div>
+            <button id="email-send-card-show" class="email-send-card-show" type="button" hidden>＋ إظهار خانة إرسال التقرير</button>
+            <div id="email-history-card" class="email-history"><button id="email-history-dismiss" class="email-card-dismiss" type="button" aria-label="إخفاء سجل إرسال التقارير" title="إخفاء">×</button><h3>سجل حالة إرسال التقارير</h3><p>يوضح هذا السجل ما قبله Gmail للإرسال وما لم يوثّق المكتب إرساله.</p><div id="email-send-history" aria-live="polite"><div class="empty-small">لا توجد تقارير محفوظة بعد.</div></div><small>قبول Gmail للإرسال لا يثبت وصول الرسالة أو قراءتها. وغياب السجل يعني أن الإرسال غير موثق في المكتب.</small></div>
+            <button id="email-history-show" class="email-send-card-show" type="button" hidden>＋ إظهار سجل حالة الإرسال</button>
+          </section>
+          <section class="panel whatsapp-panel" id="whatsapp-settings">
+            <div class="section-head compact"><div><div class="section-kicker">تنبيهات المكتب</div><h2>WhatsApp Business</h2></div><span class="mail-badge">غير مربوط</span></div>
+            <p class="panel-intro">تطبيق WhatsApp Business لديك مناسب للمراسلة اليدوية. ليرسل المكتب تنبيهات آلية، يلزم إعداد منصة WhatsApp Business من Meta.</p>
+            <div class="whatsapp-steps">
+              <div><b>١</b><p>افتح Meta Business وسجّل الدخول بحساب Facebook الذي يدير صفحة وسيط. إن لم يكن لديك حساب أعمال، أنشئه هناك.</p></div>
+              <div><b>٢</b><p>بعدها نربط رقم WhatsApp Business بمنصة Meta. لا تشارك كلمة مرور Facebook أو رموز التحقق في المحادثة.</p></div>
+              <div><b>٣</b><p>بعد الربط، نضيف إعداد التنبيهات للمكتب. ستظل كل رسالة تنتظر موافقتك قبل إرسالها.</p></div>
+            </div>
+            <div class="whatsapp-links"><a class="secondary-btn" href="https://business.facebook.com/" target="_blank" rel="noopener noreferrer">افتح Meta Business</a><a class="quiet-btn" href="https://developers.facebook.com/" target="_blank" rel="noopener noreferrer">مركز المطورين</a></div>
+            <small class="whatsapp-note">لا توجد رسائل مرسلة ولا اتصال قائم حتى الآن. ستحتاج رسائل التنبيه التي يبدأها المكتب إلى موافقة واتساب المناسبة.</small>
+          </section>
+          <div id="hire-card-wrap" class="hire-card-wrap">
+            <section id="hire-card" class="panel first-hire">
+              <button id="hire-card-dismiss" class="hire-card-dismiss" type="button" aria-label="إخفاء بطاقة الموارد البشرية" title="إخفاء">×</button>
+              <div class="hire-top"><div class="hire-avatar">HR</div><span class="hire-label">أول موظفة</span></div>
+              <div class="hire-content"><div class="section-kicker">الموارد البشرية</div><h3>مديرة الموارد البشرية</h3><p>تراجع وصف كل وظيفة، وتنسق تعيين الأدوار الأربعة وتجهيز ملفات انضمامهم.</p><div class="hire-status"><span class="status-ring"></span> معينة · الجلسة لم تبدأ</div><button id="hire-team-btn" class="hire-action">تعيين الأدوار الأربعة المعتمدة</button><button class="outline-btn" data-jd="hr.md">عرض الوصف الوظيفي <span>←</span></button><small class="hire-note">يسجل التعيين داخل المكتب؛ تشغيل جلسات AI خطوة منفصلة.</small></div>
+            </section>
+            <button id="hire-card-show" class="hire-card-show" type="button" hidden>＋ إظهار بطاقة الموارد البشرية</button>
+          </div>
+          <section class="panel activity-panel">
+            <div class="section-head compact"><div><div class="section-kicker">آخر التحديثات</div><h2>سجل المكتب</h2></div></div>
+            <div id="activity-list" class="activity-list"><div class="empty-activity"><span>◷</span><p>سيظهر هنا سجل العمل والتسليمات بعد بدء المهام.</p></div></div>
+          </section>
+          <div class="guardrail"><span>✦</span><div><b>قرارك يبقى بيدك</b><p>لا إرسال ولا نشر ولا دفع ولا تغيير إعدادات دون موافقتك لكل عملية.</p></div></div>
+        </aside>
+      </div>
+      <footer class="footer"><span>مكتب الوساطة التجارية</span><span id="storage-note">واجهة محلية · التغييرات تحفظ في هذا المتصفح وتُصدّر إلى ملف عند الطلب</span><span id="footer-version">النسخة —</span></footer>
+    </main>
+  </div>
+
+  <dialog id="jd-dialog" class="modal"><form method="dialog"><button type="submit" class="modal-close" aria-label="إغلاق">×</button></form><div class="modal-kicker">دليل الفريق</div><h2 id="jd-title">الوصف الوظيفي</h2><pre id="jd-content" class="jd-content"></pre><a id="jd-open-link" class="text-link jd-file-link" target="_blank" rel="noopener">فتح ملف الوصف الكامل ←</a></dialog>
+  <dialog id="task-dialog" class="modal task-modal"><form id="task-form"><button type="button" class="modal-close" id="task-close" aria-label="إغلاق">×</button><div class="modal-kicker">سير العمل</div><h2>إضافة مهمة</h2><label>عنوان المهمة<input name="title" required maxlength="120" placeholder="مثال: إعداد قائمة موردين للمنتج"></label><label>المسؤول<select name="assignee" id="assignee-select" required></select></label><label>الأولوية<select name="priority"><option>متوسطة</option><option>عالية</option><option>منخفضة</option></select></label><label>التسليم المتوقع<textarea name="deliverable" rows="3" placeholder="ما النتيجة التي تعتبر المهمة مكتملة؟"></textarea></label><label class="auto-task-option"><input type="checkbox" name="auto_start" checked> تشغيل تلقائي أثناء دوام المكتب</label><label class="auto-task-option"><input type="checkbox" name="web_search"> السماح بالبحث على الويب لهذه المهمة</label><div class="modal-actions"><button type="button" class="quiet-btn" id="task-cancel">إلغاء</button><button class="primary-btn" type="submit">حفظ المهمة</button></div></form></dialog>
+  <button id="scene-return" class="scene-return" type="button">↟ العودة إلى مشهد المكتب</button>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+
+
